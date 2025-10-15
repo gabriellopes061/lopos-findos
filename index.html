@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lopos Findos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="loader-wrapper">
+    <div class="loader-spinner"></div>
+  </div>
+
+  <header>
+    <h1>🌍 Lopos Findos</h1>
+    <p>Descubra o clima e imagens incríveis de qualquer cidade do mundo.</p>
+  </header>
+
+  <main>
+    <section class="search">
+      <form id="searchForm">
+        <input type="text" id="cityInput" placeholder="Digite uma cidade..." required>
+        <button type="submit">Explorar</button>
+      </form>
+    </section>
+
+    <section id="weather" class="card">
+      <h2>Previsão do tempo</h2>
+      <div id="weatherResult">Digite uma cidade para ver o clima.</div>
+    </section>
+
+    <section id="photos" class="card">
+      <h2>Fotos da cidade</h2>
+      <div id="photosResult" class="photos-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>🌐 Projeto demonstrativo — Nominatim + Open-Meteo + Pixabay</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
